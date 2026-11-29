@@ -1,0 +1,18 @@
+{
+  "name": "blacklist-tool",
+  "version": "1.1.0",
+  "title": "blacklist-tool",
+  "author": "ave",
+  "description": "homebrew for reading and modifying FunctionBlackList",
+  "details": "blacklist-tool lets you view and modify the FunctionBlackList on a Switch 2 console.\n\nThis can be used to:\n- see which games have been blocked\n- unblock games that have mandatory updates, such as Zelda: TotK, so you can play copies of games you own without having to update them.\n- install a completely custom blacklist, so you can block certain games from being booted, or from certain functionality of games from being used.",
+  "license": "MIT",
+  "changelog": "Split off 'Write payload from SD' to its own option + Added an option to sync BCAT to the data from sysmodule, if BCAT is on a later version. This can be used to revert to a safe state.",
+  "category": "Tools",
+  "url": "https://github.com/s8n/blacklist-tool",
+  "source": "https://github.com/s8n/blacklist-tool/releases/latest/download/blacklist-tool-switch2.nro",
+  "file": "blacklist-tool-switch2.nro",
+  "updated": "18/11/2026 01:00",
+  "dependencies": {},
+  "requiredDeletion": [],
+  "userDeletion": []
+}
