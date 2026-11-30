@@ -15,5 +15,6 @@
   "requiredDeletion": [],
   "userDeletion": [],
   "undeletable": true,
-  "alwaysInstalled": true
+  "alwaysInstalled": true,
+  "dependencies": {}
 }
