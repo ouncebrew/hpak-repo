@@ -1,0 +1,20 @@
+{
+  "name": "retroarch-switch2",
+  "version": "1.22.2.20261129",
+  "title": "RetroArch",
+  "author": "Libretro",
+  "description": "RetroArch frontend for Nintendo Switch 2.",
+  "details": "RetroArch is a frontend for emulators, game engines and media players.",
+  "license": "GPLv3",
+  "changelog": "1.22.2.20261129: nightly snapshot of 2026-11-29 (upstream 1.22.2).",
+  "category": "Emulation",
+  "url": "https://github.com/libretro/RetroArch",
+  "source": "https://buildbot.libretro.com/nightly/nintendo/switch2/libounce/2026-11-29_RetroArch.7z",
+  "file": "2026-11-29_RetroArch.7z",
+  "updated": "29/11/2026 17:01",
+  "requiredDeletion": [],
+  "userDeletion": [
+    "sdmc:/retroarch"
+  ],
+  "manual": true
+}
