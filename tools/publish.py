@@ -44,7 +44,7 @@ USER_AGENT = "ouncebrew-hpak-repo"
 # The fields of a package file that go to repo.json as they are.
 COPIED_FIELDS = ["title", "author", "description", "details", "license", "changelog",
                  "category", "url", "path", "dependencies", "depends",
-                 "requiredDeletion", "userDeletion"]
+                 "requiredDeletion", "userDeletion", "undeletable", "alwaysInstalled"]
 ICON_EXTENSIONS = (".png", ".jpg", ".jpeg")
 NAME_PATTERN = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
 VERSION_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._+-]*$")
@@ -220,6 +220,9 @@ def load_package(repo, file_name, allow_latest=False):
     for field in ("requiredDeletion", "userDeletion"):
         for entry in package.get(field, []):
             check_deletion_path(name, field, entry)
+    for field in ("undeletable", "alwaysInstalled"):
+        if field in package and not isinstance(package[field], bool):
+            raise PackageError(f"{name}: {field} must be true or false")
     if "sha256" in package and not re.match(r"^[0-9a-f]{64}$", package["sha256"]):
         raise PackageError(f"{name}: sha256 must be 64 lowercase hex digits")
     return package

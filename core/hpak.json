@@ -1,0 +1,19 @@
+{
+  "name": "hpak",
+  "version": "1.0.0",
+  "title": "hpak",
+  "author": "ouncebrew",
+  "description": "A package manager for Switch 2.",
+  "details": "hpak\n\nA Horizon OS package manager\n\nFeatures:\n - Full package management with a clean console-first interface\n   - Mouse mode, touch and various other functions are supported\n - Repos - use different repos for different packages\n   - The only included repo is the Ouncebrew repo, which contains basic homebrew\n - Dependencies - Packages can depend upon others, even if they are from different repos\n - App images and video - View data and gameplay of apps and games\n\n\nFAQ\nHow do I create a repo?\n\nThe sample repo is a good place to get started, but the best place is to look at the ouncebrew repo on GitHub\n\n\nI am a developer, how do I attach HPAK metadata to my releases?\nTo prepare your package for HPAK, there are a few simple steps that can be used.\nFirst, attach the json to each release, named package.json, making any changes as needed\nSecond, if you want a icon, attach a icon.png/jpg to each release (PNG, JPG or JPEG only work)\nThe json file name is package.json, and should be attached with your release.\nVersions must be x, x.x, x.x.x, or x.x.x.x, otherwise proper function is not guaranteed.\nThe required_deletions are deletions that are needed - put a directory there and it will delete it without a prompt.\nThe user deletions are deletions that are options - may include user data - user will always be prompted\nDependencies should be self-explanitory\n\n{\n    \"title\": \"My App\",\n    \"author\": \"Author Name\",\n    \"version\": \"1.0.0\",\n    \"description\": \"Short description of the app.\",\n    \"details\": \"Longer details can go here.\\n\\nMultiple lines are supported.\",\n    \"license\": \"GPLv3\",\n    \"changelog\": \"Initial release.\",\n    \"date\": \"23/11/2026 19:00\",\n    \"dependencies\": { \"other-tool\": \"1.2.x\" },\n    \"requiredDeletion\": [],\n    \"userDeletion\": []\n}\n\nWhat safety is there to protect against malicious packages?\nHPAK has some install-time safety measures against malicious packages. It will refuse to delete anything that is deemed protected\n\nDoes HPAK require internet?\nYes. If you want to be safe and still use HPAK, use 90DNS or set up your connection to allow *ouncebrew.org\n\nWhere may I find repositories with packages?\nThere are 2 built in repositories, but you are free to find more. Beware of the risks of repositories and malicious packages, however.\n\nWhat is HPAK Licensed under?\nGPLv3-only\n",
+  "license": "GPLv3",
+  "changelog": "1.0.0: Initial release.",
+  "category": "Tools",
+  "url": "https://github.com/ouncebrew/hpak",
+  "source": "https://github.com/ouncebrew/hpak/releases/latest/download/hpak.nro",
+  "file": "hpak.nro",
+  "updated": "30/11/2026 00:30",
+  "requiredDeletion": [],
+  "userDeletion": [],
+  "undeletable": true,
+  "alwaysInstalled": true
+}

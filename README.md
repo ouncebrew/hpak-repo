@@ -49,6 +49,10 @@ Each package is one file, `<repository>/<name>.json`, with its icon in
   inside `lib/` or `plugins/`. No `..`, no backslashes. The same rules
   ship in the app (`romfs:/util/deletionProtection.json`) and are enforced
   again at uninstall time.
+- `undeletable` and `alwaysInstalled` (both optional booleans, default
+  false) are repository-managed: the former forbids removing the package,
+  the latter makes hpak seed its registry metadata on startup so it always
+  shows as installed. They are never synced from an upstream `package.json`.
 
 ## Publishing
 
