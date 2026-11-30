@@ -51,9 +51,20 @@ VERSION_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._+-]*$")
 FILE_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._+-]*$")
 DATE_PATTERN = re.compile(r"^\d{2}/\d{2}/\d{4} \d{2}:\d{2}$")
 
-# Top-level SD-card folders that a package may never delete as a whole or
-# below: the system's own data and the files of kaiHEN itself.
-PROTECTED_DELETION_ROOTS = ("sdmc:/Nintendo", "sdmc:/kaihen/bin", "sdmc:/kaihen/preload")
+# Deletion safety net. Top-level folders may be deleted (packages own
+# e.g. sdmc:/retroarch) — the client is the ultimate gatekeeper and
+# re-enforces these same rules at uninstall time. Comparison is
+# case-insensitive (FAT) and trailing slashes are ignored.
+# "sdmc:/" itself is "sdmc:" here: entries are rstripped before comparing.
+# Also mirrored to the client in hpak/app/romfs/util/deletionProtection.json.
+EXACT_PROTECTED_PATHS = ("sdmc:", "sdmc:/switch", "sdmc:/config", "sdmc:/hbmenu.nro",
+                         "sdmc:/kaihen", "sdmc:/nintendo", "sdmc:/packages",
+                         "sdmc:/switch/hpak", "sdmc:/switch/hpak.nro")
+# Entire subtrees no package may touch at all (files or directories).
+SUBTREE_PROTECTED_ROOTS = ("sdmc:/nintendo", "sdmc:/packages")
+# The only kaihen subtrees a package may touch, exact files only
+# (e.g. libraries it installed); the client re-verifies with lstat.
+KAIHEN_ALLOWED_ROOTS = ("sdmc:/kaihen/lib/", "sdmc:/kaihen/plugins/")
 
 
 class PackageError(Exception):
@@ -167,14 +178,24 @@ def check_sd_path(name, field, path):
 
 
 def check_deletion_path(name, field, path):
+    # No relative escapes: entries must be absolute sdmc:/ paths without
+    # parent traversal or separators the Switch won't produce.
     check_sd_path(name, field, path)
-    trimmed = path.rstrip("/")
-    # At least two levels below the root: a package folder, never a top-level folder.
-    if trimmed.count("/") < 2:
-        raise PackageError(f"{name}: {field} entry {path!r} is a top-level folder")
-    for protected in PROTECTED_DELETION_ROOTS:
-        if trimmed == protected or trimmed.startswith(protected + "/"):
+    normalized = path.rstrip("/").lower()
+    if normalized in EXACT_PROTECTED_PATHS:
+        raise PackageError(f"{name}: {field} entry {path!r} is a protected system path")
+    for protected in SUBTREE_PROTECTED_ROOTS:
+        if normalized.startswith(protected + "/"):
             raise PackageError(f"{name}: {field} entry {path!r} is under {protected}")
+    # sdmc:/kaihen is off-limits except for exact files inside lib/ or
+    # plugins/ (e.g. libraries a package installed); directory wipes there
+    # are refused. The client re-verifies with lstat at runtime; here a
+    # file-like final component is required.
+    if normalized.startswith("sdmc:/kaihen/"):
+        if not any(normalized.startswith(root) for root in KAIHEN_ALLOWED_ROOTS):
+            raise PackageError(f"{name}: {field} entry {path!r} is under sdmc:/kaihen")
+        if "." not in normalized.rsplit("/", 1)[-1]:
+            raise PackageError(f"{name}: {field} entry {path!r} must be an exact file under sdmc:/kaihen")
 
 
 def load_package(repo, file_name, allow_latest=False):

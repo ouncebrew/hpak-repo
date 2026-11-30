@@ -41,9 +41,14 @@ Each package is one file, `<repository>/<name>.json`, with its icon in
 - `sha256` is optional. When it is there, the download must match it.
 - `"manual": true` opts a package out of the sync entirely (hand-vetted entries); it is still validated.
 - `requiredDeletion` and `userDeletion` list what hpak removes with the
-  package. Each entry is a file or a package's own folder: not a top-level
-  folder, and nothing under `sdmc:/Nintendo`, `sdmc:/kaihen/bin` or
-  `sdmc:/kaihen/preload`.
+  package. Top-level folders may be listed (e.g. `sdmc:/retroarch`).
+  Never listed: `sdmc:/`, `sdmc:/switch`, `sdmc:/config`, `sdmc:/hbmenu.nro`,
+  `sdmc:/kaihen`, `sdmc:/Nintendo`, `sdmc:/packages`, hpak itself
+  (`sdmc:/switch/hpak`), anything at all under `sdmc:/Nintendo` or
+  `sdmc:/packages`, or anything under `sdmc:/kaihen` except exact files
+  inside `lib/` or `plugins/`. No `..`, no backslashes. The same rules
+  ship in the app (`romfs:/util/deletionProtection.json`) and are enforced
+  again at uninstall time.
 
 ## Publishing
 
