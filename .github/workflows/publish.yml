@@ -1,8 +1,9 @@
 # SPDX-License-Identifier: MIT
 #
 # Publishes the hpak repositories to https://hpak.ouncebrew.org (Cloudflare R2)
-# on a push to main that changes a package, and when run by hand. Pull requests
-# are checked: every package is validated and downloaded, nothing is uploaded.
+# on a push to main that changes a package, after each successful Sync upstream
+# run, and when run by hand. Pull requests are checked: every package is
+# validated and downloaded, nothing is uploaded.
 # Secret: CLOUDFLARE_API_TOKEN, an R2 token with Object Read & Write on the
 # bucket. Variables: CLOUDFLARE_ACCOUNT_ID, R2_BUCKET.
 name: Publish
@@ -11,6 +12,12 @@ on:
   push:
     branches: [main]
     paths: [core/**, community/**, repos.json, tools/**]
+  # Sync upstream pushes its commit with GITHUB_TOKEN, and a push made with
+  # GITHUB_TOKEN starts no workflow, so Publish follows the sync run instead.
+  workflow_run:
+    workflows: ["Sync upstream"]
+    types: [completed]
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
@@ -34,7 +41,7 @@ jobs:
 
   publish:
     name: Publish to hpak.ouncebrew.org
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
