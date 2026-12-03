@@ -1,0 +1,18 @@
+{
+  "name": "screentester-ounce",
+  "version": "0.0.1",
+  "title": "ScreenTester-Ounce",
+  "author": "Marice, clamintus, impeeza; Switch 2 port by Syboxez",
+  "description": "An unofficial Switch 2 port of ScreenTester-NX",
+  "details": "ScreenTester-Ounce displays different solid colors to aid in the detection of stuck or dead pixels on your Switch 2 screen.\n\nThere is also a mode to rapidly cycle colors to attempt to repair stuck pixels.",
+  "license": "GPL-3.0",
+  "changelog": "0.0.1: Initial release",
+  "category": "Tools",
+  "url": "https://github.com/syboxez/ScreenTester-Ounce",
+  "source": "https://github.com/syboxez/ScreenTester-Ounce/releases/download/0.0.1/ScreenTester-Ounce.nro",
+  "file": "ScreenTester-Ounce.nro",
+  "updated": "14/11/2026 19:59",
+  "dependencies": {},
+  "requiredDeletion": [],
+  "userDeletion": []
+}
