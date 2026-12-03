@@ -1,6 +1,6 @@
 {
   "name": "cacert",
-  "version": "2026.11.05",
+  "version": "2026.12.03",
   "title": "CA Certificate Bundle",
   "author": "Mozilla",
   "description": "TLS Root Certificates for HTTPS",
@@ -9,10 +9,10 @@
   "changelog": "2026.11.05: Mozilla CA store update (118 certificates).",
   "category": "Miscellaneous",
   "url": "https://curl.se/docs/caextract.html",
-  "source": "https://curl.se/ca/cacert-2026-11-05.pem",
+  "source": "https://curl.se/ca/cacert-2026-12-03.pem",
   "file": "cacert.pem",
   "path": "sdmc:/kaihen/lib/",
-  "updated": "05/11/2026 04:12",
+  "updated": "03/12/2026 20:06",
   "versionSource": {
     "url": "https://curl.se/docs/caextract.html",
     "pattern": "cacert-(\\d{4})-(\\d{2})-(\\d{2})\\.pem",
