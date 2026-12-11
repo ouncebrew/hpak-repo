@@ -1,6 +1,6 @@
 {
   "name": "akira-ounce",
-  "version": "1.0.5",
+  "version": "1.0.8",
   "title": "Akira",
   "author": "xlanor, streetpea, kkwong, the chiaki-ng project",
   "description": "PS4 and PS5 Remote Play for the Switch 2.",
@@ -10,8 +10,8 @@
   "url": "https://github.com/chiaki-ng/akira-ounce",
   "source": "https://github.com/chiaki-ng/akira-ounce/releases/latest/download/akira.nro",
   "file": "akira.nro",
-  "updated": "28/11/2026 11:47",
-  "changelog": "Disabled colour picture adjustment for NX1 due to gpu shader issues, should fix in stream artifacting",
+  "updated": "10/12/2026 22:27",
+  "changelog": "Mirror ounce and nx releases\r\n\r\n**Full Changelog**: https://github.com/chiaki-ng/akira/compare/v1.0.7...v1.0.8\r\n\r",
   "dependencies": {},
   "userDeletion": [
     "sdmc:/switch/akira"
