@@ -1,6 +1,6 @@
 {
   "name": "akira-ounce",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "title": "Akira",
   "author": "xlanor, streetpea, kkwong, the chiaki-ng project",
   "description": "PS4 and PS5 Remote Play for the Switch 2.",
@@ -10,8 +10,8 @@
   "url": "https://github.com/chiaki-ng/akira-ounce",
   "source": "https://github.com/chiaki-ng/akira-ounce/releases/latest/download/akira.nro",
   "file": "akira.nro",
-  "updated": "10/12/2026 22:27",
-  "changelog": "Mirror ounce and nx releases\r\n\r\n**Full Changelog**: https://github.com/chiaki-ng/akira/compare/v1.0.7...v1.0.8\r\n\r",
+  "updated": "14/12/2026 11:16",
+  "changelog": "## What's Changed\r\n* Add Brazilian Portuguese (pt-BR) translation by @Bielzeeira28 in https://github.com/chiaki-ng/akira/pull/101\r\n* consoles: open the full keyboard for console addresses by @xlanor in https://github.com/chiaki-ng/akira/commit/f3282e52\r\n* core: bump to keep a console's host name through sightings by @xlanor in https://github.com/chiaki-ng/akira/commit/225b4326\r\n* consoles: accept only a strict ipv4 address or a valid hostname by @xlanor in https://github.com/chiaki-ng/akira/commit/834e9860\r\n* version: ship as akira 1.0.9 by @xlanor in https://github.com/chiaki-ng/akira/commit/a5be0c9b\r\n* Complete and tidy the Simplified Chinese (zh-Hans) translation by @kelvin8906 in https://github.com/chiaki-ng/akira/pull/102\r\n* i18n: add the pt-BR help for the updates settings by @Bielzeeira28 in https://github.com/chiaki-ng/akira/pull/103\r\n* Add Traditional Chinese (zh-Hant, Hong Kong) translation by @kelvin8906 in https://github.com/chiaki-ng/akira/pull/105\r\n* core: bump to ask the image host for sized images by @xlanor in https://github.com/chiaki-ng/akira/commit/cab31ed7\r\n* art: gather fetching, caching and sizing of art into one domain by @xlanor in https://github.com/chiaki-ng/akira/commit/be416579\r\n* art: keep the shelf's files in streams and its disk in one state by @xlanor in https://github.com/chiaki-ng/akira/commit/72acaddc\r\n* core: bump to ask a ps4 for 1080p by @xlanor in https://github.com/chiaki-ng/akira/commit/cabe426b\r\n\r\n**These translations are community supported**\r\n\r\n## New Contributors\r\n* @Bielzeeira28 made their first contribution in https://github.com/chiaki-ng/akira/pull/101\r\n\r\n**Full Changelog**: https://github.com/chiaki-ng/akira/compare/v1.0.8...v1.0.9",
   "dependencies": {},
   "userDeletion": [
     "sdmc:/switch/akira"
