@@ -9,14 +9,14 @@
   "changelog": "See https://github.com/capibawa/nx2-imgui/releases",
   "category": "Tools",
   "url": "https://github.com/capibawa/nx2-imgui",
-  "source": "https://github.com/capibawa/nx2-imgui/releases/download/v0.12.0/nx2-imgui-ftp.nso",
+  "source": "https://github.com/capibawa/nx2-imgui/releases/download/hpak/nx2-imgui-ftp-0.12.0.nso",
   "file": "nx2-imgui-ftp.nso",
   "path": "sdmc:/kaihen/plugins/",
   "updated": "30/12/2026 09:23",
   "versionSource": {
     "url": "https://api.github.com/repos/capibawa/nx2-imgui/releases/latest",
     "pattern": "\"tag_name\":\\s*\"v(\\d+)\\.(\\d+)\\.(\\d+)\"",
-    "sourceTemplate": "https://github.com/capibawa/nx2-imgui/releases/download/v{0}.{1}.{2}/nx2-imgui-ftp.nso"
+    "sourceTemplate": "https://github.com/capibawa/nx2-imgui/releases/download/hpak/nx2-imgui-ftp-{0}.{1}.{2}.nso"
   },
   "dependencies": {
     "nx2-imgui": "*"
