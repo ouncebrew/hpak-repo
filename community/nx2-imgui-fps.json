@@ -1,0 +1,32 @@
+{
+  "name": "nx2-imgui-fps",
+  "version": "0.12.0",
+  "title": "nx2-imgui FPS",
+  "author": "capibawa",
+  "description": "Shows the frame rate, CPU and GPU load, temperatures and battery while you play.",
+  "details": "You choose what it shows, how it looks and which corner it's in. It can also show the 1% low and a graph of the frame times.\n\nIf a game was open when you installed this, close it and start it again, or you won't see its frame rate. 32-bit games have no frame rate, and in some others the counter doesn't work.\n\nAfter installing, restart kaiHEN and press ZL + ZR + - to open the menu. You need kaiHEN 1.0.0 or later. If you have Ultrahand, remove it from /kaihen/plugins first, because the two don't work together.",
+  "license": "MIT",
+  "changelog": "See https://github.com/capibawa/nx2-imgui/releases",
+  "category": "Tools",
+  "url": "https://github.com/capibawa/nx2-imgui",
+  "source": "https://github.com/capibawa/nx2-imgui/releases/download/v0.12.0/nx2-imgui-fps.nso",
+  "file": "nx2-imgui-fps.nso",
+  "path": "sdmc:/kaihen/plugins/",
+  "updated": "30/12/2026 09:23",
+  "versionSource": {
+    "url": "https://api.github.com/repos/capibawa/nx2-imgui/releases/latest",
+    "pattern": "\"tag_name\":\\s*\"v(\\d+)\\.(\\d+)\\.(\\d+)\"",
+    "sourceTemplate": "https://github.com/capibawa/nx2-imgui/releases/download/v{0}.{1}.{2}/nx2-imgui-fps.nso"
+  },
+  "dependencies": {
+    "nx2-imgui": "*"
+  },
+  "requiredDeletion": [
+    "sdmc:/kaihen/plugins/nx2-imgui-fps/nx2-imgui-fps.nso",
+    "sdmc:/kaihen/plugins/nx2-imgui-fps/nx2-imgui-fps.nsp"
+  ],
+  "userDeletion": [
+    "sdmc:/config/nx2-imgui-fps",
+    "sdmc:/logs/nx2-imgui-fps.log"
+  ]
+}

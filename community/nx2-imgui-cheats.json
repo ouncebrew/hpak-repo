@@ -1,0 +1,32 @@
+{
+  "name": "nx2-imgui-cheats",
+  "version": "0.12.0",
+  "title": "nx2-imgui Cheats",
+  "author": "capibawa",
+  "description": "Finds, changes and freezes values in Switch 2 games, and runs cheat codes.",
+  "details": "Search a game's memory for a value, like your money, and then change or freeze it. It also runs cheat codes in Atmosphère's format. Both only work in Switch 2 games.\n\nEach game needs a small helper first. Start the game, open the menu, press \"Install\" and restart the game. Save your game before you search, because a search can crash it in rare cases. Don't play online while the helper is in the game.\n\nBefore you remove this package, close the game and press \"Remove helper\" in the menu. hpak can't do that for you, and the helper would stay in your games.\n\nAfter installing, restart kaiHEN and press ZL + ZR + - to open the menu. You need kaiHEN 1.0.0 or later. If you have Ultrahand, remove it from /kaihen/plugins first, because the two don't work together.",
+  "license": "MIT",
+  "changelog": "See https://github.com/capibawa/nx2-imgui/releases",
+  "category": "Tools",
+  "url": "https://github.com/capibawa/nx2-imgui",
+  "source": "https://github.com/capibawa/nx2-imgui/releases/download/v0.12.0/nx2-imgui-cheats.nso",
+  "file": "nx2-imgui-cheats.nso",
+  "path": "sdmc:/kaihen/plugins/",
+  "updated": "30/12/2026 09:23",
+  "versionSource": {
+    "url": "https://api.github.com/repos/capibawa/nx2-imgui/releases/latest",
+    "pattern": "\"tag_name\":\\s*\"v(\\d+)\\.(\\d+)\\.(\\d+)\"",
+    "sourceTemplate": "https://github.com/capibawa/nx2-imgui/releases/download/v{0}.{1}.{2}/nx2-imgui-cheats.nso"
+  },
+  "dependencies": {
+    "nx2-imgui": "*"
+  },
+  "requiredDeletion": [
+    "sdmc:/kaihen/plugins/nx2-imgui-cheats/nx2-imgui-cheats.nso",
+    "sdmc:/kaihen/plugins/nx2-imgui-cheats/nx2-imgui-cheats.nsp"
+  ],
+  "userDeletion": [
+    "sdmc:/config/nx2-imgui-cheats",
+    "sdmc:/logs/nx2-imgui-cheats.log"
+  ]
+}

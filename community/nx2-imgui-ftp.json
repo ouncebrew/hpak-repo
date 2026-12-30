@@ -1,0 +1,32 @@
+{
+  "name": "nx2-imgui-ftp",
+  "version": "0.12.0",
+  "title": "nx2-imgui FTP Server",
+  "author": "capibawa",
+  "description": "Copies files between the SD card and a PC over your network, also while you play.",
+  "details": "Open the menu and press \"Turn on\". Then enter the address, port, user name and password you see there in an FTP program on your PC, like FileZilla. Keep the console awake until everything is copied.\n\nPasswords and files aren't encrypted, so only use it in a network you trust.\n\nAfter installing, restart kaiHEN and press ZL + ZR + - to open the menu. You need kaiHEN 1.0.0 or later. If you have Ultrahand, remove it from /kaihen/plugins first, because the two don't work together.",
+  "license": "MIT",
+  "changelog": "See https://github.com/capibawa/nx2-imgui/releases",
+  "category": "Tools",
+  "url": "https://github.com/capibawa/nx2-imgui",
+  "source": "https://github.com/capibawa/nx2-imgui/releases/download/v0.12.0/nx2-imgui-ftp.nso",
+  "file": "nx2-imgui-ftp.nso",
+  "path": "sdmc:/kaihen/plugins/",
+  "updated": "30/12/2026 09:23",
+  "versionSource": {
+    "url": "https://api.github.com/repos/capibawa/nx2-imgui/releases/latest",
+    "pattern": "\"tag_name\":\\s*\"v(\\d+)\\.(\\d+)\\.(\\d+)\"",
+    "sourceTemplate": "https://github.com/capibawa/nx2-imgui/releases/download/v{0}.{1}.{2}/nx2-imgui-ftp.nso"
+  },
+  "dependencies": {
+    "nx2-imgui": "*"
+  },
+  "requiredDeletion": [
+    "sdmc:/kaihen/plugins/nx2-imgui-ftp/nx2-imgui-ftp.nso",
+    "sdmc:/kaihen/plugins/nx2-imgui-ftp/nx2-imgui-ftp.nsp"
+  ],
+  "userDeletion": [
+    "sdmc:/config/nx2-imgui-ftp",
+    "sdmc:/logs/nx2-imgui-ftp.log"
+  ]
+}
