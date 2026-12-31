@@ -1,0 +1,32 @@
+{
+  "name": "nx2-imgui-game-tuner",
+  "version": "0.13.0",
+  "title": "nx2-imgui Game Tuner",
+  "author": "capibawa",
+  "description": "Changes a game's speed and frame rate, or pauses it.",
+  "details": "Slow a game down, speed it up, or pause it and go through it one frame at a time. You can also run it at 60 or 120 fps, or hold it at 30 or 40. Some games limit the frame rate themselves or run at the wrong speed when you change it. Those need a patch, and the plugin doesn't come with any.\n\nThe first time you use it in a game, turn on \"Use in this game\" and restart the game. Before you play online, turn it off and restart the game again. It doesn't work with 32-bit games or together with Lite Salt, and some other games don't work with it either.\n\nGame Tuner used to be called Game Speed. If you still have that plugin, delete nx2-imgui-game-speed from /kaihen/plugins first, because the two get in each other's way.\n\nAfter you remove this package, restart kaiHEN, and the game too if one is open.\n\nAfter installing, restart kaiHEN and press ZL + ZR + - to open the menu. You need kaiHEN 1.0.0 or later. If you have Ultrahand, remove it from /kaihen/plugins first, because the two don't work together.",
+  "license": "MIT",
+  "changelog": "See https://github.com/capibawa/nx2-imgui/releases",
+  "category": "Tools",
+  "url": "https://github.com/capibawa/nx2-imgui",
+  "source": "https://github.com/capibawa/nx2-imgui/releases/download/hpak/nx2-imgui-game-tuner-0.13.0.nso",
+  "file": "nx2-imgui-game-tuner.nso",
+  "path": "sdmc:/kaihen/plugins/",
+  "updated": "31/12/2026 22:05",
+  "versionSource": {
+    "url": "https://api.github.com/repos/capibawa/nx2-imgui/releases/latest",
+    "pattern": "\"tag_name\":\\s*\"v(\\d+)\\.(\\d+)\\.(\\d+)\"",
+    "sourceTemplate": "https://github.com/capibawa/nx2-imgui/releases/download/hpak/nx2-imgui-game-tuner-{0}.{1}.{2}.nso"
+  },
+  "dependencies": {
+    "nx2-imgui": "*"
+  },
+  "requiredDeletion": [
+    "sdmc:/kaihen/plugins/nx2-imgui-game-tuner/nx2-imgui-game-tuner.nso",
+    "sdmc:/kaihen/plugins/nx2-imgui-game-tuner/nx2-imgui-game-tuner.nsp"
+  ],
+  "userDeletion": [
+    "sdmc:/config/nx2-imgui-game-tuner",
+    "sdmc:/logs/nx2-imgui-game-tuner.log"
+  ]
+}
