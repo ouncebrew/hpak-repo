@@ -1,0 +1,20 @@
+{
+  "name": "nsmbwnx",
+  "version": "1.0.8",
+  "title": "NSMBWnx",
+  "author": "leleletus",
+  "description": "The NSMBWnx app: checks your files, updates itself and starts the port you build on a PC from your own copy of the game.",
+  "details": "NSMBWnx is an unofficial native port of New Super Mario Bros. Wii. This app contains nothing from the game: each person builds the game part on a PC, from their own copy of the USA disc (SMNE01, revision 1), with the free tool at github.com/leleletus/nsmbw-switch-port.\n\nWith everything in place it goes straight into the game. If something is missing, it says what and shows the steps and a QR code. It updates itself from GitHub after asking, and says when there are improvements to the game that need building again on the PC.\n\nEnglish and Spanish. Not affiliated with Nintendo.",
+  "license": "Non-commercial",
+  "changelog": "1.0.8: The game shows the buttons of the Switch. Closing the game from the HOME menu is quick again and gives no error. Fixes the - and + gesture of the performance panel. Build the game part again on the PC to get these changes.",
+  "category": "Games",
+  "url": "https://github.com/leleletus/nsmbw-switch-port",
+  "source": "https://github.com/leleletus/nsmbw-switch-port/releases/latest/download/NSMBWnx-Switch2.nro",
+  "file": "NSMBWnx-Switch2.nro",
+  "path": "sdmc:/switch/NSMBWnx/",
+  "updated": "31/12/2026 15:16",
+  "requiredDeletion": [],
+  "userDeletion": [
+    "sdmc:/switch/NSMBWnx/"
+  ]
+}
