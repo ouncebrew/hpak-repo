@@ -1,0 +1,21 @@
+{
+  "name": "letssing-peanuts",
+  "version": "11.1.3",
+  "title": "Let's Sing (peanuts)",
+  "author": "leleletus",
+  "description": "Unofficial Switch 2 app that runs your own copy of Let's Sing 2026. Requires your own game data.",
+  "details": "Runs the Let's Sing 2026 you own as a homebrew app on Switch 2, at about 60 FPS, with its DLC and your own songs. Use a phone as a microphone (CantaMic app) and sing with friends far away in rooms.\n\nThis app contains nothing from the game. You prepare the game folder once on a PC, from your own dump, with the free builder; if it is missing, the app shows the steps and a QR code. About 4 GB.\n\nNeeds kaiHEN on firmware 23.0.1. Open the homebrew menu from a 64-bit game (tested: Switch Sports Resort for Switch 2, and Mario Kart 8 Deluxe with its update 4.0 or later). Only one physical microphone works for now.\n\nWith a connection it looks for new versions on GitHub and asks before installing. Not affiliated with Nintendo or with the makers of Let's Sing.",
+  "license": "GPL-3.0",
+  "changelog": "11.1.3: same Switch 2 app as 11.1.2. The microphone fix reaches Android, Linux and Windows.",
+  "category": "Games",
+  "url": "https://github.com/leleletus/letssing-port",
+  "source": "https://github.com/leleletus/letssing-port/releases/latest/download/LetsSing-Peanuts.nro",
+  "file": "LetsSing-Peanuts.nro",
+  "path": "sdmc:/switch/peanuts/",
+  "updated": "31/12/2026 15:00",
+  "dependencies": {},
+  "requiredDeletion": [],
+  "userDeletion": [
+    "sdmc:/switch/peanuts/"
+  ]
+}
