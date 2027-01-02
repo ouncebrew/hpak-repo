@@ -1,0 +1,32 @@
+{
+  "name": "nx2-imgui-mods",
+  "version": "0.13.0",
+  "title": "nx2-imgui Mods",
+  "author": "capibawa",
+  "description": "Turns LayeredFS mods on and off, for Switch and Switch 2 games.",
+  "details": "Start a game and open the menu to see which folder its mods go in. Then you can turn each one on or off, or save a group of them as a set. The files are only moved while the game is closed, so close it after you've changed something.\n\nMods that are on keep working if you remove this package. Turn off the ones you don't want before you do.\n\nAfter installing, restart kaiHEN and press ZL + ZR + - to open the menu. You need kaiHEN 1.0.0 or later. If you have Ultrahand, remove it from /kaihen/plugins first, because the two don't work together.",
+  "license": "MIT",
+  "changelog": "See https://github.com/capibawa/nx2-imgui/releases",
+  "category": "Tools",
+  "url": "https://github.com/capibawa/nx2-imgui",
+  "source": "https://github.com/capibawa/nx2-imgui/releases/download/hpak/nx2-imgui-mods-0.13.0.nso",
+  "file": "nx2-imgui-mods.nso",
+  "path": "sdmc:/kaihen/plugins/",
+  "updated": "31/12/2026 22:05",
+  "versionSource": {
+    "url": "https://api.github.com/repos/capibawa/nx2-imgui/releases/latest",
+    "pattern": "\"tag_name\":\\s*\"v(\\d+)\\.(\\d+)\\.(\\d+)\"",
+    "sourceTemplate": "https://github.com/capibawa/nx2-imgui/releases/download/hpak/nx2-imgui-mods-{0}.{1}.{2}.nso"
+  },
+  "dependencies": {
+    "nx2-imgui": "*"
+  },
+  "requiredDeletion": [
+    "sdmc:/kaihen/plugins/nx2-imgui-mods/nx2-imgui-mods.nso",
+    "sdmc:/kaihen/plugins/nx2-imgui-mods/nx2-imgui-mods.nsp"
+  ],
+  "userDeletion": [
+    "sdmc:/config/nx2-imgui-mods",
+    "sdmc:/logs/nx2-imgui-mods.log"
+  ]
+}

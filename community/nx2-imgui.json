@@ -1,0 +1,30 @@
+{
+  "name": "nx2-imgui",
+  "version": "0.13.0",
+  "title": "nx2-imgui",
+  "author": "capibawa",
+  "description": "The menu for the nx2-imgui plugins, on top of games and the HOME menu.",
+  "details": "This draws the menus and windows of the nx2-imgui plugins. There isn't much to do in it without one, so choose the plugins you want, like FPS, Cheats or Mods. hpak installs nx2-imgui along with them.\n\nAfter installing, restart kaiHEN and press ZL + ZR + - to open the list of plugins. If your controller has a C button, you can also hold that for half a second.\n\nYou need kaiHEN 1.0.0 or later. If you have Ultrahand (nx-ovlloader or ovll), remove it from /kaihen/plugins first, because the two don't work together.\n\nThe menu can also update itself and its plugins. hpak doesn't notice that, so it may still offer you a version you already have.",
+  "license": "MIT",
+  "changelog": "See https://github.com/capibawa/nx2-imgui/releases",
+  "category": "Tools",
+  "url": "https://github.com/capibawa/nx2-imgui",
+  "source": "https://github.com/capibawa/nx2-imgui/releases/download/hpak/nx2-imgui-0.13.0.nso",
+  "file": "nx2-imgui.nso",
+  "path": "sdmc:/kaihen/plugins/",
+  "updated": "31/12/2026 22:05",
+  "versionSource": {
+    "url": "https://api.github.com/repos/capibawa/nx2-imgui/releases/latest",
+    "pattern": "\"tag_name\":\\s*\"v(\\d+)\\.(\\d+)\\.(\\d+)\"",
+    "sourceTemplate": "https://github.com/capibawa/nx2-imgui/releases/download/hpak/nx2-imgui-{0}.{1}.{2}.nso"
+  },
+  "dependencies": {},
+  "requiredDeletion": [
+    "sdmc:/kaihen/plugins/nx2-imgui/nx2-imgui.nso",
+    "sdmc:/kaihen/plugins/nx2-imgui/nx2-imgui.nsp"
+  ],
+  "userDeletion": [
+    "sdmc:/config/nx2-imgui",
+    "sdmc:/logs/nx2-imgui.log"
+  ]
+}
